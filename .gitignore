@@ -1,0 +1,20 @@
+# Credenciais
+.env
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs (configurações pessoais)
+.idea/
+*.swp
+.vscode/settings.json
+
+# Claude Code (configurações locais do agente de IA)
+.claude/
